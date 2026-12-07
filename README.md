@@ -193,19 +193,12 @@ SSLC — 93%
 
 ---
 
-## ✧ 08 — Beyond Technology
-
-- 🌱 National Service Scheme (NSS)
-- 🚀 Anti-Drug Club
-- 🤾 Inter-Zonal Handball
-
-### Languages
+## ✧ 08 — Languages
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Tamil-Native-8DB9F0?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/English-Communication-E9E8F8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hindi-Communication-F5B69E?style=for-the-badge"/>
 
 </div>
 
